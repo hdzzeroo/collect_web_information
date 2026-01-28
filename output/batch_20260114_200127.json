@@ -1,0 +1,176 @@
+[
+  {
+    "school_id": 458,
+    "domain": "www.kcg.ac.jp",
+    "urls": [
+      "https://www.kcg.ac.jp/admission/a2026/"
+    ],
+    "pages_fetched": 1,
+    "pages_total": 1,
+    "page_contents": [
+      {
+        "url": "https://www.kcg.ac.jp/admission/a2026/",
+        "title": "2026年度募集要項 | インターネット出願・募集要項 | 京都コンピュータ学院",
+        "text_length": 1750
+      }
+    ],
+    "extracted_at": "2026-01-14T20:01:11.499303",
+    "structured_data": {
+      "school_info": {
+        "name": "京都コンピュータ学院",
+        "address": "〒601-8407 京都市南区西九条寺ノ前町10-5",
+        "phone": "0120-988-680"
+      },
+      "admission_methods": [
+        {
+          "method_type": "AO入試",
+          "method_name": "AO入学（全日制課程）＜専願＞第1次",
+          "target_students": [
+            "高校生"
+          ],
+          "application_period": {
+            "start": null,
+            "end": null
+          },
+          "exam_dates": [],
+          "exam_content": [],
+          "required_documents": [],
+          "fees": {
+            "application_fee": null,
+            "admission_fee": null,
+            "tuition_annual": null
+          },
+          "requirements": [],
+          "benefits": []
+        },
+        {
+          "method_type": "AO入試",
+          "method_name": "AO入学＜専願＞第2次",
+          "target_students": [
+            "高校生"
+          ],
+          "application_period": {
+            "start": null,
+            "end": null
+          },
+          "exam_dates": [],
+          "exam_content": [],
+          "required_documents": [],
+          "fees": {
+            "application_fee": null,
+            "admission_fee": null,
+            "tuition_annual": null
+          },
+          "requirements": [],
+          "benefits": []
+        },
+        {
+          "method_type": "推薦入試",
+          "method_name": "一般推薦入学＜専願＞",
+          "target_students": [
+            "高校生"
+          ],
+          "application_period": {
+            "start": null,
+            "end": null
+          },
+          "exam_dates": [],
+          "exam_content": [],
+          "required_documents": [],
+          "fees": {
+            "application_fee": null,
+            "admission_fee": null,
+            "tuition_annual": null
+          },
+          "requirements": [],
+          "benefits": []
+        },
+        {
+          "method_type": "推薦入試",
+          "method_name": "指定校推薦入学＜専願＞",
+          "target_students": [
+            "高校生"
+          ],
+          "application_period": {
+            "start": null,
+            "end": null
+          },
+          "exam_dates": [],
+          "exam_content": [],
+          "required_documents": [],
+          "fees": {
+            "application_fee": null,
+            "admission_fee": null,
+            "tuition_annual": null
+          },
+          "requirements": [],
+          "benefits": []
+        },
+        {
+          "method_type": "一般入試",
+          "method_name": "学科試験入学＜併願可＞",
+          "target_students": [
+            "高校生"
+          ],
+          "application_period": {
+            "start": null,
+            "end": null
+          },
+          "exam_dates": [],
+          "exam_content": [],
+          "required_documents": [],
+          "fees": {
+            "application_fee": null,
+            "admission_fee": null,
+            "tuition_annual": null
+          },
+          "requirements": [],
+          "benefits": []
+        },
+        {
+          "method_type": "推薦入試",
+          "method_name": "校友会推薦入学＜専願＞",
+          "target_students": [
+            "高校生"
+          ],
+          "application_period": {
+            "start": null,
+            "end": null
+          },
+          "exam_dates": [],
+          "exam_content": [],
+          "required_documents": [],
+          "fees": {
+            "application_fee": null,
+            "admission_fee": null,
+            "tuition_annual": null
+          },
+          "requirements": [],
+          "benefits": []
+        }
+      ],
+      "international_student": {
+        "available": true,
+        "japanese_requirement": null,
+        "special_conditions": []
+      },
+      "extraction_confidence": 0.7,
+      "missing_information": [
+        "application_period",
+        "exam_dates",
+        "exam_content",
+        "required_documents",
+        "fees",
+        "requirements",
+        "benefits",
+        "japanese_requirement"
+      ]
+    },
+    "raw_texts": [
+      {
+        "url": "https://www.kcg.ac.jp/admission/a2026/",
+        "text": "京都コンピュータ学院は日本最初のコンピュータ教育機関です \n   \nTM\n\n0120-988-680\n［入学相談窓口］\n\n0120-829-628\n［留学生入学相談窓口］\n\n\nアクセス\n\nお問い合わせ\n\n留学生の皆様へ\n学校紹介\n学科\n就職・資格・\n進路\n校舎・設備\nキャンパスライフ\nイベント案内・\nオープンキャンパス\nインターネット出願・\n募集要項\nトップ » インターネット出願・募集要項 » 2026年度募集要項\n2026年度募集要項\n\nadmission\n\n募集学科について\n募集学科\n入学試験・出願について\nAO入学（全日制課程）＜専願＞第1次\nAO入学＜専願＞第2次\n一般推薦入学＜専願＞\n指定校推薦入学＜専願＞\n学科試験入学＜併願可＞\n校友会推薦入学＜専願＞\n情報コミュニケーション科（夜間部）\n学費・入学手続について\n学費・入学手続\nノートパソコンの必携について\n奨学制度について\n高等教育修学支援新制度\n奨学制度\n奨学生試験の出願・必要書類\n教育ローンのご紹介\n提携教育ローン\n国の教育ローン\n銀行の教育ローン\n書類ダウンロード\n2026年度学生募集要項（PDF）\n書類ダウンロード\n通信制課程・単位制学科・その他のコースについて\n通信制課程\n単位制学科\n情報処理科 KCGI併修コース\n情報コミュニケーション科 イブニング1年コース\n編入・転入学について\n編入学生募集要項\n転入学生募集要項\n科目等履修生・聴講生\n科目等履修生・聴講生\n外国人学生について\n外国人留学生について\n通信制課程\n\n資料請求\n\nオープンキャンパス\n\n入学希望の皆様へ\n保護者の皆様へ\n教員・教育機関の皆様へ\n卒業生の皆様へ\n企業の採用担当の皆様へ\n教職員採用情報\n在学生ポータルサイト\n学科\nアート・デザイン学系\nビジネス学系\nコンピュータサイエンス学系\nデジタルゲーム学系\nエンジニアリング学系\n留学生のためのコース\n通信制課程\nIT留学\n短期・夜間で資格取得\n校舎・設備\n京都駅前校\nデザインカレッジ（鴨川校）\nテクニカルカレッジ（洛北校）\n学校紹介\n沿革\n教育の特色\n奨学制度\n実践的なカリキュラム\n9時30分始業\n単位制\n大学院併修プログラム\nオープンキャンパス\n夏祭りスペシャル\nハロウィンスペシャル\nクリスマススペシャル\n春休みスペシャル\nゲームイベント\nデザインカレッジ(鴨川校)見学\n個別相談&学校見学会\nマンガ・アニメイベント\nプレミアムバレンタイン\n声優イベント\n初音ミクスペシャルイベント\n3DCG・デザインイベント\nアートデザインイベント\n女子限定\nイベント\nサマーフェスタ2025\nKCG AWARDS 2025 学生作品発表会\nクラシックコンサート\nワークショップ\nMUΣA Live Show\n京都国際マンガ・アニメフェア2025\nデジタルの日2022記念講演会\nキャンパスライフ\n学生の活躍\nインターネット出願・募集要項\nインターネット出願\n書類ダウンロード\n就職\n内定者インタビュー2025\n就職サポート制度\n卒業生が最先端\n資格取得サポート\n留学生の皆様へ\n留学生オンラインオープンキャンパス\n留学生入学説明会\n留学生進学相談会\nスペシャルコンテンツ\nKCG blog\n.kyoto京都ドメイン\nサイバー京都研究所\nアキューム\n創立60周年サイト\nきょこたん\n大文字ウェブカメラ\n伝説のカレーレシピ\n11月祭\nソーシャルメディア公式アカウント一覧\nお問い合わせ一覧\nよくある質問（Q&A）\n交通アクセス\n求人票ダウンロード\n教職員採用情報\nサイトポリシー\nソーシャルメディアポリシー\nサイトマップ\nKCGグループ\n京都情報大学院大学\n京都日本語研修センター\n京都自動車専門学校\nKCG資料館\nTM\n\n〒601-8407 京都市南区西九条寺ノ前町10-5\nTEL: 0120-988-680（入学相談窓口） Email: hello@kcg.ac.jp\nTEL: 0120-829-628（留学生入学相談窓口） Email: admissions@kcg.ac.jp\n\nAll contents copyright (C) Kyoto Computer Gakuin."
+      }
+    ]
+  }
+]

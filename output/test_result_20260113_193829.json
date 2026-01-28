@@ -1,0 +1,133 @@
+{
+  "school_info": {
+    "name": "HAL東京",
+    "address": "〒160-0023 東京都新宿区西新宿1-7-3 総合校舎コクーンタワー",
+    "phone": "03-3344-1010"
+  },
+  "admission_methods": [
+    {
+      "method_type": "AO入試",
+      "method_name": null,
+      "target_students": [
+        "高校生",
+        "社会人",
+        "留学生"
+      ],
+      "application_period": {
+        "start": null,
+        "end": null
+      },
+      "exam_dates": [],
+      "exam_content": [],
+      "required_documents": [],
+      "fees": {
+        "application_fee": null,
+        "admission_fee": null,
+        "tuition_annual": null
+      },
+      "requirements": [],
+      "benefits": []
+    },
+    {
+      "method_type": "推薦入試",
+      "method_name": null,
+      "target_students": [
+        "高校生"
+      ],
+      "application_period": {
+        "start": null,
+        "end": null
+      },
+      "exam_dates": [],
+      "exam_content": [],
+      "required_documents": [],
+      "fees": {
+        "application_fee": null,
+        "admission_fee": null,
+        "tuition_annual": null
+      },
+      "requirements": [],
+      "benefits": []
+    },
+    {
+      "method_type": "一般入試",
+      "method_name": null,
+      "target_students": [
+        "高校生",
+        "社会人"
+      ],
+      "application_period": {
+        "start": null,
+        "end": null
+      },
+      "exam_dates": [],
+      "exam_content": [],
+      "required_documents": [],
+      "fees": {
+        "application_fee": null,
+        "admission_fee": null,
+        "tuition_annual": null
+      },
+      "requirements": [],
+      "benefits": []
+    },
+    {
+      "method_type": "編入学",
+      "method_name": null,
+      "target_students": [
+        "社会人"
+      ],
+      "application_period": {
+        "start": null,
+        "end": null
+      },
+      "exam_dates": [],
+      "exam_content": [],
+      "required_documents": [],
+      "fees": {
+        "application_fee": null,
+        "admission_fee": null,
+        "tuition_annual": null
+      },
+      "requirements": [],
+      "benefits": []
+    }
+  ],
+  "international_student": {
+    "available": true,
+    "japanese_requirement": null,
+    "special_conditions": [
+      "日本での暮らしや日常生活に対するサポート",
+      "日本企業への就職および労働査証の取得サポート"
+    ]
+  },
+  "extraction_confidence": 0.7,
+  "missing_information": [
+    "application_period",
+    "exam_dates",
+    "exam_content",
+    "required_documents",
+    "fees",
+    "requirements",
+    "benefits",
+    "japanese_requirement"
+  ],
+  "source_urls": [
+    "https://www.hal.ac.jp/tokyo/enter",
+    "https://www.hal.ac.jp/tokyo/enter#WEB出願",
+    "https://www.hal.ac.jp/tokyo/enter#留学生入学要項",
+    "https://www.hal.ac.jp/tokyo/enter#学費・住まいのサポート"
+  ],
+  "metadata": {
+    "source_urls": [
+      "https://www.hal.ac.jp/tokyo/enter",
+      "https://www.hal.ac.jp/tokyo/enter#WEB出願",
+      "https://www.hal.ac.jp/tokyo/enter#留学生入学要項",
+      "https://www.hal.ac.jp/tokyo/enter#学費・住まいのサポート"
+    ],
+    "extracted_at": "2026-01-13T19:38:29.353190",
+    "pages_visited": 4,
+    "pdfs_processed": 0,
+    "iterations": 4
+  }
+}
